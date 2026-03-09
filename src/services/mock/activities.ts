@@ -1,0 +1,68 @@
+import type { Activity } from '@/types'
+
+export const mockActivities: Activity[] = [
+  {
+    id: '1',
+    user: 'Sarah Chen',
+    action: 'deployed',
+    target: 'Website Redesign v3.2',
+    timestamp: '2026-03-09T14:30:00Z',
+    type: 'deploy',
+  },
+  {
+    id: '2',
+    user: 'Marcus Johnson',
+    action: 'commented on',
+    target: 'Mobile App PR #284',
+    timestamp: '2026-03-09T13:15:00Z',
+    type: 'comment',
+  },
+  {
+    id: '3',
+    user: 'Emily Rodriguez',
+    action: 'created',
+    target: 'New Design System Components',
+    timestamp: '2026-03-09T11:45:00Z',
+    type: 'create',
+  },
+  {
+    id: '4',
+    user: 'Aisha Patel',
+    action: 'updated',
+    target: 'Analytics Dashboard filters',
+    timestamp: '2026-03-09T10:20:00Z',
+    type: 'update',
+  },
+  {
+    id: '5',
+    user: 'David Kim',
+    action: 'deleted',
+    target: 'Deprecated API endpoints',
+    timestamp: '2026-03-09T09:00:00Z',
+    type: 'delete',
+  },
+  {
+    id: '6',
+    user: 'Carlos Mendez',
+    action: 'deployed',
+    target: 'Payment Integration hotfix',
+    timestamp: '2026-03-08T17:30:00Z',
+    type: 'deploy',
+  },
+  {
+    id: '7',
+    user: 'Sophia Lee',
+    action: 'created',
+    target: 'Q1 Financial Report',
+    timestamp: '2026-03-08T15:00:00Z',
+    type: 'create',
+  },
+  {
+    id: '8',
+    user: 'Nathan Brooks',
+    action: 'updated',
+    target: 'User permissions schema',
+    timestamp: '2026-03-08T12:45:00Z',
+    type: 'update',
+  },
+]

@@ -1,0 +1,68 @@
+import type { Report } from '@/types'
+
+export const mockReports: Report[] = [
+  {
+    id: '1',
+    title: 'Monthly Revenue Report',
+    type: 'financial',
+    date: '2026-03-01',
+    status: 'ready',
+    size: '2.4 MB',
+  },
+  {
+    id: '2',
+    title: 'User Engagement Analytics',
+    type: 'analytics',
+    date: '2026-03-01',
+    status: 'ready',
+    size: '1.8 MB',
+  },
+  {
+    id: '3',
+    title: 'Q1 Performance Summary',
+    type: 'performance',
+    date: '2026-03-05',
+    status: 'generating',
+    size: '--',
+  },
+  {
+    id: '4',
+    title: 'Security Audit Results',
+    type: 'audit',
+    date: '2026-02-28',
+    status: 'ready',
+    size: '3.1 MB',
+  },
+  {
+    id: '5',
+    title: 'Traffic Sources Breakdown',
+    type: 'analytics',
+    date: '2026-02-15',
+    status: 'ready',
+    size: '1.2 MB',
+  },
+  {
+    id: '6',
+    title: 'Annual Financial Overview',
+    type: 'financial',
+    date: '2026-01-15',
+    status: 'ready',
+    size: '5.6 MB',
+  },
+  {
+    id: '7',
+    title: 'Infrastructure Health Report',
+    type: 'performance',
+    date: '2026-04-01',
+    status: 'scheduled',
+    size: '--',
+  },
+  {
+    id: '8',
+    title: 'Compliance Audit Q1',
+    type: 'audit',
+    date: '2026-04-15',
+    status: 'scheduled',
+    size: '--',
+  },
+]
